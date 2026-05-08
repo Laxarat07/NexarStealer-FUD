@@ -1,0 +1,28 @@
+# Node.js bağımlılıkları ve modülleri
+node_modules/
+bot/node_modules/
+
+# Hassas Yapılandırma ve Çevre Değişkenleri
+.env
+bot/.env
+users.json
+bot/users.json
+
+# Çöp, Geçici ve Test Klasörleri
+trash/
+bot/temp_builds/
+
+# Derleme Çıktıları ve İkili (Binary) Dosyalar
+*.exe
+*.o
+*.obj
+*.enc
+src/obj/
+dropper/*.o
+dropper/*.exe
+
+# Log Dosyaları
+*.log
+compile_log.txt
+src/compile_log.txt
+bot/builds.log
